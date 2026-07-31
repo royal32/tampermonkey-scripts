@@ -14,6 +14,8 @@ Install [Tampermonkey](https://www.tampermonkey.net/), then choose a script:
 | [BeatSaver Difficulty Filter](https://raw.githubusercontent.com/royal32/tampermonkey-scripts/main/BeatSaver%20Difficulty%20Filter.user.js) | Filters map listings by visible difficulty labels. |
 | [IKEA 3D Model Downloader](https://raw.githubusercontent.com/royal32/tampermonkey-scripts/main/IKEA%203D%20Model%20Downloader.user.js) | Adds a 3D-model download button to IKEA product pages. |
 | [Tailscale: Organize tagged devices](https://raw.githubusercontent.com/royal32/tampermonkey-scripts/main/Tailscale%3A%20Organize%20tagged%20devices.user.js) | Separates and compacts tagged devices in the admin console. |
+| [18650 Store Sold out Product Filter](https://raw.githubusercontent.com/royal32/tampermonkey-scripts/main/18650%20Battery%20Store%20Sold%20Out%20Filter.user.js) | Adds sold-out product filter for 18650 Battery Store. |
+
 
 Tampermonkey will check this repository for updates. When changing a script,
 increment its `@version` before publishing.
